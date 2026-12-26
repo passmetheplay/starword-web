@@ -1,0 +1,111 @@
+# StarWord（星词 · MateBy）— 浮世绘插画背单词
+
+> 免注册、打开即背的雅思高频学术词浮世绘插画体验版。每背会一词点亮一颗星，支持英/美双音、FSRS 本地复习排程、考期倒排、3:4 浮世星图打卡海报导出与零账号进度同步码。
+
+- 网址: https://star.mateby.com/
+- 主品牌: https://mateby.com/
+- 当前样板词书: 雅思高频核心 1000 词（100 词样板 · 方案 5 现代浮世绘版画）
+- 免费与 App 境界说明: 网页版永久免费开放公开体验词组（无需登录）；完整离线词库、锁屏磨耳朵、iOS 桌面星空小组件与零账号 SW1 同步码跨端衔接将在 StarWord iOS App V1.0 中提供。
+
+## 首批样板词表（Band 7+）
+
+- **resilient** (adj. /rɪˈzɪliənt/): 有韧性的；能迅速恢复的 — Resilient coastal cities invest in green parks that absorb storm surges and bounce back quickly.
+- **ephemeral** (adj. /ɪˈfemərəl/): 短暂的；转瞬即逝的 — Social media trends are often ephemeral, disappearing almost as fast as they arrive.
+- **catalyst** (n. /ˈkætəlɪst/): 催化剂；促成变化的关键因素 — Affordable broadband served as a catalyst for remote work across smaller towns.
+- **stagnant** (adj. /ˈstæɡnənt/): 停滞的；不流动的；萧条的 — Without fresh investment, the local manufacturing sector remained stagnant for nearly a decade.
+- **adversity** (n. /ədˈvɜːsəti/): 逆境；困境 — Many athletes turn early adversity into lasting discipline.
+- **adaptable** (adj. /əˈdæptəbl/): 适应性强的 — Adaptable workers thrive when industries shift rapidly.
+- **endure** (v. /ɪnˈdjʊə(r)/): 忍耐；经受；持续 — Ancient stone arches endure centuries of wind and rain.
+- **volatile** (adj. /ˈvɒlətaɪl/): 动荡的；易变的 — Volatile energy markets push countries toward renewables.
+- **turbulent** (adj. /ˈtɜːbjələnt/): 动荡的；汹涌的 — The airline navigated safely through turbulent mountain skies.
+- **inevitable** (adj. /ɪnˈevɪtəbl/): 不可避免的 — Some degree of automation appears inevitable in logistics.
+- **ubiquitous** (adj. /juːˈbɪkwɪtəs/): 无处不在的；随处可见的 — Digital payment codes have become ubiquitous in street markets and major department stores alike.
+- **ambiguous** (adj. /æmˈbɪɡjuəs/): 模棱两可的；含糊不清的 — The survey question was so ambiguous that respondents interpreted it in two completely different ways.
+- **pragmatic** (adj. /præɡˈmætɪk/): 务实的；讲究实效的 — The mayor adopted a pragmatic approach, upgrading bus lanes first instead of waiting years for a subway.
+- **complacent** (adj. /kəmˈpleɪsnt/): 自满的；麻痹大意的 — Market leaders cannot afford to grow complacent while agile startups keep testing new ideas.
+- **nuanced** (adj. /ˈnjuːɑːnst/): 细致入微的；有微妙差别的 — Her essay offered a nuanced view of urban tourism.
+- **skeptical** (adj. /ˈskeptɪkl/): 持怀疑态度的 — Voters remained skeptical of promises lacking funding details.
+- **bias** (n. /ˈbaɪəs/): 偏见；偏向 — Blind review helps reduce unconscious bias in grading.
+- **empathy** (n. /ˈempəθi/): 共情；同理心 — Good design begins with empathy for everyday users.
+- **consensus** (n. /kənˈsensəs/): 共识；一致意见 — Delegates reached a consensus on cutting plastic waste.
+- **paradox** (n. /ˈpærədɒks/): 悖论；自相矛盾的情况 — Greater choice often creates the paradox of harder decisions.
+- **mitigate** (v. /ˈmɪtɪɡeɪt/): 缓解；减轻（损害或风险） — Planting urban trees can significantly mitigate the heat island effect during summer.
+- **scarcity** (n. /ˈskeəsəti/): 稀缺；短缺 — Severe water scarcity has forced regional farms to switch to drip irrigation systems.
+- **proliferate** (v. /prəˈlɪfəreɪt/): 激增；迅速繁殖或扩散 — Short-video platforms have proliferated rapidly over the past five years.
+- **fluctuate** (v. /ˈflʌktʃueɪt/): 波动；起伏不定 — Global grain prices tend to fluctuate sharply whenever extreme weather hits key exporters.
+- **sustainable** (adj. /səˈsteɪnəbl/): 可持续的 — Cities are expanding sustainable rail networks.
+- **depletion** (n. /dɪˈpliːʃn/): 枯竭；消耗殆尽 — Soil depletion lowers crop yields across dry regions.
+- **biodiversity** (n. /ˌbaɪəʊdaɪˈvɜːsəti/): 生物多样性 — Coastal wetlands protect rich marine biodiversity.
+- **erosion** (n. /ɪˈrəʊʒn/): 侵蚀；水土流失 — Tree roots help prevent hillside erosion during monsoons.
+- **habitat** (n. /ˈhæbɪtæt/): 栖息地 — Expanding roads fragment wildlife habitats.
+- **conservation** (n. /ˌkɒnsəˈveɪʃn/): 保护；节约利用 — Water conservation starts with fixing small leaks.
+- **innovative** (adj. /ˈɪnəvətɪv/): 创新的 — Innovative materials make solar panels lighter.
+- **automation** (n. /ˌɔːtəˈmeɪʃn/): 自动化 — Automation improves speed in modern factories.
+- **disrupt** (v. /dɪsˈrʌpt/): 打乱；颠覆 — Extreme storms frequently disrupt regional flights.
+- **obsolete** (adj. /ˌɒbsəˈliːt/): 过时的；淘汰的 — Cassette players became obsolete after streaming arrived.
+- **versatile** (adj. /ˈvɜːsətaɪl/): 多才多艺的；多用途的 — Bamboo is a versatile material in architecture and crafts.
+- **surveillance** (n. /sɜːˈveɪləns/): 监控；监视 — Public surveillance raises privacy concerns.
+- **simulate** (v. /ˈsɪmjuleɪt/): 模拟；仿真 — Flight crews simulate emergencies before flying.
+- **streamline** (v. /ˈstriːmlaɪn/): 精简；使高效流畅 — Digital forms streamline hospital check-in.
+- **prototype** (n. /ˈprəʊtətaɪp/): 原型；雏形 — Engineers tested the wooden prototype in wind tunnels.
+- **breakthrough** (n. /ˈbreɪkθruː/): 重大突破 — The vaccine trial marked a medical breakthrough.
+- **incentive** (n. /ɪnˈsentɪv/): 激励；诱因 — Tax credits provide an incentive for green building.
+- **subsidy** (n. /ˈsʌbsədi/): 补贴；津贴 — Rural buses often depend on a public subsidy.
+- **lucrative** (adj. /ˈluːkrətɪv/): 利润丰厚的；赚钱的 — Exporting specialty tea proved highly lucrative.
+- **deficit** (n. /ˈdefɪsɪt/): 赤字；亏空 — Rising fuel imports widened the trade deficit.
+- **prosperity** (n. /prɒˈsperəti/): 繁荣；兴旺 — Trade routes brought lasting prosperity to port towns.
+- **commodity** (n. /kəˈmɒdəti/): 商品；大宗货品 — Clean water may become a scarce commodity.
+- **monopoly** (n. /məˈnɒpəli/): 垄断 — One platform held a near monopoly on ads.
+- **recession** (n. /rɪˈseʃn/): 经济衰退；萧条 — Small cafés struggled during the brief recession.
+- **tariff** (n. /ˈtærɪf/): 关税；价目表 — Higher tariffs raised prices on imported steel.
+- **allocate** (v. /ˈæləkeɪt/): 分配；拨给 — Councils must allocate funds fairly across schools.
+- **legislation** (n. /ˌledʒɪsˈleɪʃn/): 法规；立法 — New legislation bans single-use plastics in shops.
+- **enforce** (v. /ɪnˈfɔːs/): 强制执行；实施 — Rangers enforce strict fishing bans inside reefs.
+- **accountable** (adj. /əˈkaʊntəbl/): 负有责任的；应受问责的 — Officials must stay accountable to local residents.
+- **transparent** (adj. /trænsˈpærənt/): 透明的；公开明了的 — A transparent budget builds long-term public trust.
+- **regulation** (n. /ˌreɡjuˈleɪʃn/): 规章；监管规则 — Safety regulation lowered construction accidents.
+- **deter** (v. /dɪˈtɜː(r)/): 威慑；阻止 — Visible patrols help deter nighttime theft.
+- **mandatory** (adj. /ˈmændətəri/): 强制性的；必须的 — Helmets are mandatory on urban bike highways.
+- **exempt** (v. /ɪɡˈzempt/): 豁免；免除 — Small charities are exempt from property taxes.
+- **implement** (v. /ˈɪmplɪment/): 实施；落实 — Schools began to implement outdoor play hours.
+- **reform** (n. /rɪˈfɔːm/): 改革；革新 — Transit reform cut daily commute times.
+- **heritage** (n. /ˈherɪtɪdʒ/): 遗产；传统传承 — Craft festivals celebrate local cultural heritage.
+- **diversity** (n. /daɪˈvɜːsəti/): 多样性 — Workplace diversity sparks creative problem solving.
+- **migrate** (v. /maɪˈɡreɪt/): 迁徙；移居 — Millions of songbirds migrate south before winter.
+- **integrate** (v. /ˈɪntɪɡreɪt/): 融入；整合 — Language classes help newcomers integrate smoothly.
+- **prestigious** (adj. /preˈstɪdʒəs/): 享有盛誉的；德高望重的 — She earned a scholarship to a prestigious academy.
+- **altruism** (n. /ˈæltruɪzəm/): 利他主义；无私关怀 — Quiet acts of altruism hold neighborhoods together.
+- **conformity** (n. /kənˈfɔːməti/): 从众；遵循一致 — Strong conformity can discourage bold ideas.
+- **stereotype** (n. /ˈsteriətaɪp/): 刻板印象 — Travel breaks down cultural stereotypes.
+- **alienation** (n. /ˌeɪliəˈneɪʃn/): 疏离感；隔阂 — Long commutes can deepen urban alienation.
+- **nostalgia** (n. /nɒˈstældʒə/): 怀旧；乡愁 — Old vinyl songs spark gentle nostalgia.
+- **infrastructure** (n. /ˈɪnfrəstrʌktʃə(r)/): 基础设施 — Modern infrastructure lowers freight costs.
+- **congestion** (n. /kənˈdʒestʃən/): 拥堵；阻塞 — Peak-hour congestion wastes fuel and time.
+- **sprawl** (n. /sprɔːl/): 无序蔓延 — Suburban sprawl increases car dependency.
+- **metropolis** (n. /məˈtrɒpəlɪs/): 大都市 — Tokyo functions as a remarkably punctual metropolis.
+- **commute** (v. /kəˈmjuːt/): 通勤 — Many residents commute by ferry across the bay.
+- **revitalize** (v. /ˌriːˈvaɪtəlaɪz/): 振兴；重焕生机 — Art markets helped revitalize the old dock.
+- **skyline** (n. /ˈskaɪlaɪn/): 天际线 — New towers reshaped the coastal skyline.
+- **residential** (adj. /ˌrezɪˈdenʃl/): 住宅区的 — Quiet residential lanes sit just behind the market.
+- **amenity** (n. /əˈmiːnəti/): 便民设施；生活配套 — Parks and libraries are vital civic amenities.
+- **density** (n. /ˈdensəti/): 密度 — Higher density supports walkable transit.
+- **cognitive** (adj. /ˈkɒɡnətɪv/): 认知的 — Sleep strengthens cognitive flexibility and recall.
+- **sedentary** (adj. /ˈsedntri/): 久坐的 — Sedentary office habits raise health risks.
+- **chronic** (adj. /ˈkrɒnɪk/): 慢性的；长期的 — Chronic stress disrupts healthy sleep patterns.
+- **fatigue** (n. /fəˈtiːɡ/): 疲劳；乏力 — Driver fatigue remains a leading road hazard.
+- **alleviate** (v. /əˈliːvieɪt/): 缓和；减轻 — Evening walks help alleviate mental tension.
+- **rehabilitate** (v. /ˌriːəˈbɪlɪteɪt/): 康复；恢复原状 — Clinics help patients rehabilitate after surgery.
+- **epidemic** (n. /ˌepɪˈdemɪk/): 流行病；蔓延现象 — Health teams contained the seasonal epidemic.
+- **mindfulness** (n. /ˈmaɪndfʊlnəs/): 正念；专注当下 — Short mindfulness breaks improve study focus.
+- **vulnerability** (n. /ˌvʌlnərəˈbɪləti/): 脆弱性；易受伤害 — Coastal homes face growing storm vulnerability.
+- **longevity** (n. /lɒnˈdʒevəti/): 长寿；长久存在 — Balanced diets contribute to healthy longevity.
+- **compelling** (adj. /kəmˈpelɪŋ/): 令人信服的；极具吸引力的 — The report presents compelling climate evidence.
+- **refute** (v. /rɪˈfjuːt/): 反驳；驳斥 — New fossils refute the older migration claim.
+- **corroborate** (v. /kəˈrɒbəreɪt/): 证实；印证 — Independent tests corroborate the lab findings.
+- **undermine** (v. /ˌʌndəˈmaɪn/): 逐渐削弱；暗中破坏 — Rumors quickly undermine team confidence.
+- **elaborate** (v. /ɪˈlæbəreɪt/): 详细阐述 — Please elaborate on how the survey worked.
+- **coherent** (adj. /kəʊˈhɪərənt/): 连贯的；条理清晰的 — High-scoring essays build a coherent narrative.
+- **arbitrary** (adj. /ˈɑːbɪtrəri/): 武断的；随意的 — Arbitrary deadlines frustrate engineering teams.
+- **substantiate** (v. /səbˈstænʃieɪt/): 用事实证实 — Writers must substantiate claims with data.
+- **implication** (n. /ˌɪmplɪˈkeɪʃn/): 潜在影响；含义 — Policy shifts carry wide economic implications.
+- **pragmatism** (n. /ˈpræɡmətɪzəm/): 实用主义 — Her pragmatism turned theory into results.

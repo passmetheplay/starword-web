@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="washi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>StarWord 星词 — 浮世绘插画背单词 · 免注册免费体验版</title>
+  <meta name="description" content="打开即背的雅思高频学术词浮世绘插画背单词网页版：一词一幅北斋风木刻插画、英美双音、FSRS 本地复习排程、浮世星图点亮与 3:4 打卡海报导出，零账号同步码无缝衔接 iOS App。">
+  <link rel="canonical" href="https://star.mateby.com/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="StarWord 星词">
+  <meta property="og:title" content="StarWord 星词 — 浮世绘插画背单词">
+  <meta property="og:description" content="打开即背的雅思高频学术词浮世绘插画体验版：一词一幅北斋风木刻插画、英美双音、浮世星图点亮与 3:4 打卡海报导出。">
+  <meta property="og:url" content="https://star.mateby.com/">
+  <meta property="og:image" content="https://star.mateby.com/assets/webp/resilient.webp">
+  <meta name="theme-color" content="#F5EFE0">
+  <link rel="stylesheet" href="./styles.css?v=20261226-8">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./" aria-label="StarWord 星词 首页">
+        <span class="brand-mark" aria-hidden="true">星</span>
+        <span class="brand-text">
+          <span class="brand-name">StarWord 星词</span>
+          <span class="brand-sub">浮世绘 · IELTS Core 1000</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主视图">
+        <button class="tab-btn active" data-view="study" type="button">今日背词</button>
+        <button class="tab-btn" data-view="starmap" type="button">浮世星图</button>
+        <button class="tab-btn" data-view="atlas" type="button">浮世图鉴</button>
+        <button class="tab-btn" data-view="sync" type="button">同步与考期</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="progress-pill" id="headerProgress" title="当前已点亮星数">✦ 0 / --</span>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换日间和纸与蓝染夜色主题">夜色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- View 1: Today Study (Open-Book Folio) -->
+    <section class="view active" id="view-study" aria-label="今日背词">
+      <div class="folio-stage" id="studyContent"></div>
+    </section>
+
+    <!-- View 2: Ukiyo-e Star Map -->
+    <section class="view" id="view-starmap" aria-label="浮世星图">
+      <div class="sky-panel">
+        <div class="sky-head">
+          <div>
+            <h2 id="skyTitle">浮世星图</h2>
+            <p class="sky-sub" id="skySub">点选任意星座放大查看单词星芒，每掌握一词永久点亮金箔星芒与朱砂连线。</p>
+          </div>
+          <div class="sky-legend">
+            <span><i class="dot dot-m"></i>已掌握</span>
+            <span><i class="dot dot-l"></i>学习中</span>
+            <span><i class="dot dot-u"></i>未学</span>
+          </div>
+        </div>
+        <div class="sky-toolbar" id="skyToolbar" hidden></div>
+        <svg class="starmap-svg" id="starmapSvg" viewBox="0 0 1080 560" role="img" aria-label="浮世绘星座学习星图"></svg>
+        <div class="poster-actions">
+          <span class="sky-tip">已点亮进度自动保存于本机浏览器，可一键生成 3:4 打卡海报。</span>
+          <button class="btn btn-gold" id="openPosterBtn" type="button">生成 3:4 打卡海报</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 3: Gallery-First Atlas -->
+    <section class="view" id="view-atlas" aria-label="浮世图鉴">
+      <div class="atlas-header">
+        <div>
+          <h2 id="atlasHeading">浮世绘词卡图鉴</h2>
+          <p class="atlas-sub">北斋 × 川濑巴水现代木刻画册，点选任意画片展开研读。</p>
+        </div>
+        <div class="atlas-controls">
+          <div class="search-wrap">
+            <svg class="search-ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="9" cy="9" r="6"></circle>
+              <path d="M13.5 13.5L17 17" stroke-linecap="round"></path>
+            </svg>
+            <input type="search" id="atlasSearch" placeholder="搜索单词、释义或星座…">
+          </div>
+          <div class="filter-pills" id="atlasFilters" role="tablist" aria-label="状态筛选">
+            <button class="filter-pill active" data-filter="all" type="button">全部</button>
+            <button class="filter-pill" data-filter="mastered" type="button">已掌握</button>
+            <button class="filter-pill" data-filter="learning" type="button">学习中</button>
+            <button class="filter-pill" data-filter="unseen" type="button">未学</button>
+          </div>
+        </div>
+      </div>
+      <div class="atlas-grid" id="atlasGrid"></div>
+    </section>
+
+    <!-- View 4: Stats, Exam Countdown, SW1 Sync & Honest Plan -->
+    <section class="view" id="view-sync" aria-label="同步与考期">
+      <div class="stats-row" aria-label="学习进度概览">
+        <div class="stat-card">
+          <div class="stat-label">已点亮（掌握/标熟）</div>
+          <div class="stat-val stat-gold" id="statMastered">0 / --</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">学习中</div>
+          <div class="stat-val stat-learn" id="statLearning">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">今日待复习</div>
+          <div class="stat-val stat-vermilion" id="statDue">--</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">连续打卡</div>
+          <div class="stat-val" id="statStreak">0 天</div>
+        </div>
+      </div>
+
+      <div class="sync-grid">
+        <div class="section-card">
+          <h2>考期倒排计算器</h2>
+          <p class="section-sub">按 IELTS Core 1,000 目标词量，自动推算每日建议新学量。</p>
+          <div class="planner-fields">
+            <label class="field">目标考试日期
+              <input type="date" id="examDateInput">
+            </label>
+            <label class="field">当前全库已掌握（词）
+              <input type="number" id="knownCountInput" min="0" max="1000" value="0">
+            </label>
+          </div>
+          <div class="plan-result" id="planResult">请选择考试日期自动计算每日任务。</div>
+        </div>
+
+        <div class="section-card">
+          <h2>零账号 SW1: 进度同步码</h2>
+          <p class="section-sub">无需注册登录。进度自动保存本机，导出同步码可粘贴进 StarWord iOS App 一键无损衔接。</p>
+          <div class="sync-actions">
+            <button class="btn btn-sm btn-primary" id="exportSyncBtn" type="button">导出同步码</button>
+            <button class="btn btn-sm" id="importSyncBtn" type="button">导入同步码</button>
+            <button class="btn btn-sm btn-outline" id="resetProgressBtn" type="button">清空进度</button>
+          </div>
+          <textarea class="sync-area" id="syncTextarea" placeholder="点击「导出同步码」生成，或粘贴 SW1: 同步码后点击「导入」…"></textarea>
+        </div>
+      </div>
+
+      <div class="section-card honest-card">
+        <div>
+          <h3>明牌免费边界 · 网页版 &amp; iOS App</h3>
+          <p class="section-sub" style="margin-bottom:0;">
+            网页公开体验版永久免注册免费使用，无弹窗、无倒计时套路；iOS App V1.0（开发中）支持完整离线图文音包、锁屏磨耳朵轮播、桌面浮世星图小组件与零账号 SW1 同步码跨端衔接。
+          </p>
+        </div>
+        <div class="honest-links">
+          <a href="https://mateby.com/" target="_blank" rel="noopener">MateBy 主站</a>
+          <a href="./llms.txt">llms.txt</a>
+          <a href="./sitemap.xml">sitemap.xml</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    StarWord（星词）· <a href="https://mateby.com/" target="_blank" rel="noopener">MateBy 出品</a> · 方案 5 现代浮世绘木刻版画 · <a href="./llms.txt">llms.txt</a>
+  </footer>
+
+  <!-- Mobile Floating Glass Dock (matches iOS 26 tab bar) -->
+  <nav class="mobile-dock" aria-label="移动端主导航">
+    <button class="dock-btn active" data-view="study" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v3M4.9 10.9l2.1 2.1M19.1 10.9l-2.1 2.1M3 18h18M7 18a5 5 0 0 1 10 0"></path>
+      </svg>
+      <span>今日</span>
+    </button>
+    <button class="dock-btn" data-view="starmap" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3z"></path>
+      </svg>
+      <span>星图</span>
+    </button>
+    <button class="dock-btn" data-view="atlas" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="4" y="4" width="6.5" height="7" rx="1.5"></rect>
+        <rect x="13.5" y="4" width="6.5" height="7" rx="1.5"></rect>
+        <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"></rect>
+        <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"></rect>
+      </svg>
+      <span>图鉴</span>
+    </button>
+    <button class="dock-btn" data-view="sync" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.5M20 12a8 8 0 0 1-13.7 5.7L4 15.5"></path>
+        <path d="M20 4v4.5h-4.5M4 20v-4.5h4.5"></path>
+      </svg>
+      <span>同步</span>
+    </button>
+  </nav>
+
+  <!-- Poster Modal -->
+  <div class="modal-backdrop" id="posterModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <strong>3:4 浮世星图打卡海报</strong>
+        <button class="btn btn-sm btn-outline" id="closePosterBtn" type="button">关闭</button>
+      </div>
+      <canvas id="posterCanvas" width="750" height="1000"></canvas>
+      <div class="modal-foot">
+        <button class="btn btn-primary" id="downloadPosterBtn" type="button">下载 PNG 海报</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toastText"></span>
+    <button class="btn btn-sm btn-gold" id="undoBtn" type="button" style="display:none;">撤销</button>
+  </div>
+
+  <script type="module" src="./mesm-word-tts.js?v=20261226-8"></script>
+  <script src="./app.js?v=20261226-8"></script>
+</body>
+</html>
