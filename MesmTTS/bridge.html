@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MesmTTS Offline Bridge</title>
+</head>
+<body>
+<script>
+const VOICE_CONFIG = {
+  heart: { gainDb: 2.4 },
+  miles: {
+    gainDb: 2.8,
+    join: { gap_scale: 0.597, lead_keep_s: 0.02 },
+  },
+};
+
+function normalizeVoice(voice) {
+  return voice === "miles" ? "miles" : "heart";
+}
+
+function encodeWavBytes(samples, sampleRate, gainDb) {
+  const gain = Math.pow(10, gainDb / 20);
+  const y = new Float32Array(samples.length);
+  for (let i = 0; i < samples.length; i++) {
+    const s = samples[i] * gain;
+    const a = Math.abs(s);
+    y[i] = a <= 0.9 ? s : Math.sign(s) * (0.9 + 0.1 * Math.tanh((a - 0.9) / 0.1));
+  }
+
+  const buffer = new ArrayBuffer(44 + 2 * y.length);
+  const view = new DataView(buffer);
+  const writeString = (offset, str) => {
+    for (let i = 0; i < str.length; i++) {
+      view.setUint8(offset + i, str.charCodeAt(i));
+    }
+  };
+
+  writeString(0, "RIFF");
+  view.setUint32(4, 36 + 2 * y.length, true);
+  writeString(8, "WAVE");
+  writeString(12, "fmt ");
+  view.setUint32(16, 16, true);
+  view.setUint16(20, 1, true);
+  view.setUint16(22, 1, true);
+  view.setUint32(24, sampleRate, true);
+  view.setUint32(28, 2 * sampleRate, true);
+  view.setUint16(32, 2, true);
+  view.setUint16(34, 16, true);
+  writeString(36, "data");
+  view.setUint32(40, 2 * y.length, true);
+
+  for (let i = 0; i < y.length; i++) {
+    const clamped = Math.max(-1, Math.min(1, y[i]));
+    view.setInt16(44 + 2 * i, Math.round(clamped * 32767), true);
+  }
+  return new Uint8Array(buffer);
+}
+
+function uint8ToBase64(bytes) {
+  const chunkSize = 8192;
+  let binary = "";
+  for (let i = 0; i < bytes.length; i += chunkSize) {
+    const slice = bytes.subarray(i, Math.min(i + chunkSize, bytes.length));
+    binary += String.fromCharCode(...slice);
+  }
+  return btoa(binary);
+}
+
+window.__mesmHeartPromise = null;
+window.__mesmMilesPromise = null;
+
+function ensureHeart() {
+  if (!window.__mesmHeartPromise) {
+    window.__mesmHeartPromise = (async () => {
+      const mod = await import("./paradee.mjs");
+      return await mod.loadParadee({ model: "v2g_v3", int8: 2, warmup: true });
+    })();
+  }
+  return window.__mesmHeartPromise;
+}
+
+function ensureMiles() {
+  if (!window.__mesmMilesPromise) {
+    window.__mesmMilesPromise = (async () => {
+      const [, pdnMod, flowMod] = await Promise.all([
+        ensureHeart(),
+        import("./pv/pdn.mjs"),
+        import("./pv/flow.mjs"),
+      ]);
+      const relaxed = pdnMod.relaxedSimdSupported();
+      const modelUrl = new URL("./models/miles.pdn", window.location.href).href;
+      const wasmUrl = new URL(relaxed ? "./pv/pdn_r.wasm" : "./pv/pdn.wasm", window.location.href).href;
+      const engine = await pdnMod.createEngine(modelUrl, {
+        wasm: wasmUrl,
+        relaxed,
+        int8: false,
+        warmup: true,
+      });
+      return { engine, join: flowMod.normJoin(VOICE_CONFIG.miles.join), joinParts: flowMod.joinParts };
+    })();
+  }
+  return window.__mesmMilesPromise;
+}
+
+window.__mesmEnsureReady = async (voice = "heart") => {
+  const voiceId = normalizeVoice(voice);
+  try {
+    if (voiceId === "miles") {
+      await ensureMiles();
+    } else {
+      await ensureHeart();
+    }
+    return { ok: true, voice: voiceId };
+  } catch (e) {
+    if (voiceId === "miles") {
+      window.__mesmMilesPromise = null;
+    } else {
+      window.__mesmHeartPromise = null;
+    }
+    return { ok: false, voice: voiceId, error: String(e && (e.stack || e.message || e)) };
+  }
+};
+
+window.__mesmSynthesize = async (text, speed = 0.95, voice = "heart") => {
+  const voiceId = normalizeVoice(voice);
+  const ready = await window.__mesmEnsureReady(voiceId);
+  if (!ready.ok) {
+    throw new Error(ready.error || "MesmTTS init failed");
+  }
+  const spd = Number(speed) || 0.95;
+  const heartTts = await ensureHeart();
+  const sampleRate = heartTts.sampleRate || 24000;
+  let samples;
+
+  if (voiceId === "miles") {
+    const miles = await ensureMiles();
+    const pieces = await heartTts.plan(String(text));
+    const parts = pieces.map((piece) => miles.engine.synth(piece.ids, spd));
+    samples = miles.joinParts(parts, miles.join);
+  } else {
+    samples = await heartTts.synth(String(text), { speed: spd });
+  }
+
+  const wavBytes = encodeWavBytes(samples, sampleRate, VOICE_CONFIG[voiceId].gainDb);
+  return {
+    base64: uint8ToBase64(wavBytes),
+    durationSec: samples.length / sampleRate,
+    sampleRate,
+    voice: voiceId,
+  };
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+# StarWord（星词 · MateBy）— 浮世绘插画背单词
+
+> 免注册、打开即背的雅思高频核心 600 词浮世绘插画免费体验版。每背会一词点亮一颗星，支持英/美双音、FSRS 本地复习排程、考期倒排、3:4 浮世星图打卡海报导出与零账号 SW1: 进度同步码。
+
+- 网址: https://star.mateby.com/
+- 全部 100 词静态词表: https://star.mateby.com/words/
+- 100 组易混词辨析总表: https://star.mateby.com/confusables.html
+- 词根助记与写作搭配速查表: https://star.mateby.com/roots.html
+- 雅思 7+ 词汇 1 分钟自测: https://star.mateby.com/quiz.html
+- A4 无水印默写打印表: https://star.mateby.com/print.html
+- 出品品牌: MateBy（StarWord 星词）
+- 隐私政策: https://passmetheplay.github.io/pub_doc/starword_privacy.html
+- 产品介绍与支持: https://passmetheplay.github.io/pub_doc/starword_intro.html
+- 当前词库口径: 雅思高频核心 600 词（免费公开体验 100 词 / 10 星座 · 完整 600 词 20 大星座离线包见 StarWord iOS App）
+- 免费与 App 边界说明: 网页版永久免费免注册开放公开体验词组；完整 600 词离线图文音包、锁屏磨耳朵、每日学习提醒、iOS 桌面星空小组件与零账号 SW1: 同步码跨端衔接见 StarWord iOS App V1.0（即将上架）。
+
+## 10 大主题星座词群
+
+- [韧性与变迁（Resilience & Change · 10 词）](https://star.mateby.com/constellations/resilience.html)
+- [社会与认知（Society & Perception · 10 词）](https://star.mateby.com/constellations/perception.html)
+- [环境与尺度（Environment & Scale · 10 词）](https://star.mateby.com/constellations/environment.html)
+- [科技演进（Technology & Shift · 10 词）](https://star.mateby.com/constellations/technology.html)
+- [经济贸易（Economy & Trade · 10 词）](https://star.mateby.com/constellations/economy.html)
+- [政策治理（Policy & Governance · 10 词）](https://star.mateby.com/constellations/governance.html)
+- [人文社会（Culture & Society · 10 词）](https://star.mateby.com/constellations/society.html)
+- [城市空间（Urban Space · 10 词）](https://star.mateby.com/constellations/urban.html)
+- [健康心理（Health & Mind · 10 词）](https://star.mateby.com/constellations/health.html)
+- [学术论证（Academic Reasoning · 10 词）](https://star.mateby.com/constellations/argument.html)
+
+## 公开体验词表（100 词 · 含独立浮世绘助记页）
+
+- [**resilient**](https://star.mateby.com/words/resilient.html) (adj. /rɪˈzɪliənt/): 有韧性的；能迅速恢复的 — Resilient coastal cities invest in green parks that absorb storm surges and bounce back quickly.
+- [**ephemeral**](https://star.mateby.com/words/ephemeral.html) (adj. /ɪˈfemərəl/): 短暂的；转瞬即逝的 — Social media trends are often ephemeral, disappearing almost as fast as they arrive.
+- [**catalyst**](https://star.mateby.com/words/catalyst.html) (n. /ˈkætəlɪst/): 催化剂；促成变化的关键因素 — Affordable broadband served as a catalyst for remote work across smaller towns.
+- [**stagnant**](https://star.mateby.com/words/stagnant.html) (adj. /ˈstæɡnənt/): 停滞的；不流动的；萧条的 — Without fresh investment, the local manufacturing sector remained stagnant for nearly a decade.
+- [**adversity**](https://star.mateby.com/words/adversity.html) (n. /ədˈvɜːsəti/): 逆境；困境 — Many athletes turn early adversity into lasting discipline.
+- [**adaptable**](https://star.mateby.com/words/adaptable.html) (adj. /əˈdæptəbl/): 适应性强的 — Adaptable workers thrive when industries shift rapidly.
+- [**endure**](https://star.mateby.com/words/endure.html) (v. /ɪnˈdjʊə(r)/): 忍耐；经受；持续 — Ancient stone arches endure centuries of wind and rain.
+- [**volatile**](https://star.mateby.com/words/volatile.html) (adj. /ˈvɒlətaɪl/): 动荡的；易变的 — Volatile energy markets push countries toward renewables.
+- [**turbulent**](https://star.mateby.com/words/turbulent.html) (adj. /ˈtɜːbjələnt/): 动荡的；汹涌的 — The airline navigated safely through turbulent mountain skies.
+- [**inevitable**](https://star.mateby.com/words/inevitable.html) (adj. /ɪnˈevɪtəbl/): 不可避免的 — Some degree of automation appears inevitable in logistics.
+- [**ubiquitous**](https://star.mateby.com/words/ubiquitous.html) (adj. /juːˈbɪkwɪtəs/): 无处不在的；随处可见的 — Digital payment codes have become ubiquitous in street markets and major department stores alike.
+- [**ambiguous**](https://star.mateby.com/words/ambiguous.html) (adj. /æmˈbɪɡjuəs/): 模棱两可的；含糊不清的 — The survey question was so ambiguous that respondents interpreted it in two completely different ways.
+- [**pragmatic**](https://star.mateby.com/words/pragmatic.html) (adj. /præɡˈmætɪk/): 务实的；讲究实效的 — The mayor adopted a pragmatic approach, upgrading bus lanes first instead of waiting years for a subway.
+- [**complacent**](https://star.mateby.com/words/complacent.html) (adj. /kəmˈpleɪsnt/): 自满的；麻痹大意的 — Market leaders cannot afford to grow complacent while agile startups keep testing new ideas.
+- [**nuanced**](https://star.mateby.com/words/nuanced.html) (adj. /ˈnjuːɑːnst/): 细致入微的；有微妙差别的 — Her essay offered a nuanced view of urban tourism.
+- [**skeptical**](https://star.mateby.com/words/skeptical.html) (adj. /ˈskeptɪkl/): 持怀疑态度的 — Voters remained skeptical of promises lacking funding details.
+- [**bias**](https://star.mateby.com/words/bias.html) (n. /ˈbaɪəs/): 偏见；偏向 — Blind review helps reduce unconscious bias in grading.
+- [**empathy**](https://star.mateby.com/words/empathy.html) (n. /ˈempəθi/): 共情；同理心 — Good design begins with empathy for everyday users.
+- [**consensus**](https://star.mateby.com/words/consensus.html) (n. /kənˈsensəs/): 共识；一致意见 — Delegates reached a consensus on cutting plastic waste.
+- [**paradox**](https://star.mateby.com/words/paradox.html) (n. /ˈpærədɒks/): 悖论；自相矛盾的情况 — Greater choice often creates the paradox of harder decisions.
+- [**mitigate**](https://star.mateby.com/words/mitigate.html) (v. /ˈmɪtɪɡeɪt/): 缓解；减轻（损害或风险） — Planting urban trees can significantly mitigate the heat island effect during summer.
+- [**scarcity**](https://star.mateby.com/words/scarcity.html) (n. /ˈskeəsəti/): 稀缺；短缺 — Severe water scarcity has forced regional farms to switch to drip irrigation systems.
+- [**proliferate**](https://star.mateby.com/words/proliferate.html) (v. /prəˈlɪfəreɪt/): 激增；迅速繁殖或扩散 — Short-video platforms have proliferated rapidly over the past five years.
+- [**fluctuate**](https://star.mateby.com/words/fluctuate.html) (v. /ˈflʌktʃueɪt/): 波动；起伏不定 — Global grain prices tend to fluctuate sharply whenever extreme weather hits key exporters.
+- [**sustainable**](https://star.mateby.com/words/sustainable.html) (adj. /səˈsteɪnəbl/): 可持续的 — Cities are expanding sustainable rail networks.
+- [**depletion**](https://star.mateby.com/words/depletion.html) (n. /dɪˈpliːʃn/): 枯竭；消耗殆尽 — Soil depletion lowers crop yields across dry regions.
+- [**biodiversity**](https://star.mateby.com/words/biodiversity.html) (n. /ˌbaɪəʊdaɪˈvɜːsəti/): 生物多样性 — Coastal wetlands protect rich marine biodiversity.
+- [**erosion**](https://star.mateby.com/words/erosion.html) (n. /ɪˈrəʊʒn/): 侵蚀；水土流失 — Tree roots help prevent hillside erosion during monsoons.
+- [**habitat**](https://star.mateby.com/words/habitat.html) (n. /ˈhæbɪtæt/): 栖息地 — Expanding roads fragment wildlife habitats.
+- [**conservation**](https://star.mateby.com/words/conservation.html) (n. /ˌkɒnsəˈveɪʃn/): 保护；节约利用 — Water conservation starts with fixing small leaks.
+- [**innovative**](https://star.mateby.com/words/innovative.html) (adj. /ˈɪnəvətɪv/): 创新的 — Innovative materials make solar panels lighter.
+- [**automation**](https://star.mateby.com/words/automation.html) (n. /ˌɔːtəˈmeɪʃn/): 自动化 — Automation improves speed in modern factories.
+- [**disrupt**](https://star.mateby.com/words/disrupt.html) (v. /dɪsˈrʌpt/): 打乱；颠覆 — Extreme storms frequently disrupt regional flights.
+- [**obsolete**](https://star.mateby.com/words/obsolete.html) (adj. /ˌɒbsəˈliːt/): 过时的；淘汰的 — Cassette players became obsolete after streaming arrived.
+- [**versatile**](https://star.mateby.com/words/versatile.html) (adj. /ˈvɜːsətaɪl/): 多才多艺的；多用途的 — Bamboo is a versatile material in architecture and crafts.
+- [**surveillance**](https://star.mateby.com/words/surveillance.html) (n. /sɜːˈveɪləns/): 监控；监视 — Public surveillance raises privacy concerns.
+- [**simulate**](https://star.mateby.com/words/simulate.html) (v. /ˈsɪmjuleɪt/): 模拟；仿真 — Flight crews simulate emergencies before flying.
+- [**streamline**](https://star.mateby.com/words/streamline.html) (v. /ˈstriːmlaɪn/): 精简；使高效流畅 — Digital forms streamline hospital check-in.
+- [**prototype**](https://star.mateby.com/words/prototype.html) (n. /ˈprəʊtətaɪp/): 原型；雏形 — Engineers tested the wooden prototype in wind tunnels.
+- [**breakthrough**](https://star.mateby.com/words/breakthrough.html) (n. /ˈbreɪkθruː/): 重大突破 — The vaccine trial marked a medical breakthrough.
+- [**incentive**](https://star.mateby.com/words/incentive.html) (n. /ɪnˈsentɪv/): 激励；诱因 — Tax credits provide an incentive for green building.
+- [**subsidy**](https://star.mateby.com/words/subsidy.html) (n. /ˈsʌbsədi/): 补贴；津贴 — Rural buses often depend on a public subsidy.
+- [**lucrative**](https://star.mateby.com/words/lucrative.html) (adj. /ˈluːkrətɪv/): 利润丰厚的；赚钱的 — Exporting specialty tea proved highly lucrative.
+- [**deficit**](https://star.mateby.com/words/deficit.html) (n. /ˈdefɪsɪt/): 赤字；亏空 — Rising fuel imports widened the trade deficit.
+- [**prosperity**](https://star.mateby.com/words/prosperity.html) (n. /prɒˈsperəti/): 繁荣；兴旺 — Trade routes brought lasting prosperity to port towns.
+- [**commodity**](https://star.mateby.com/words/commodity.html) (n. /kəˈmɒdəti/): 商品；大宗货品 — Clean water may become a scarce commodity.
+- [**monopoly**](https://star.mateby.com/words/monopoly.html) (n. /məˈnɒpəli/): 垄断 — One platform held a near monopoly on ads.
+- [**recession**](https://star.mateby.com/words/recession.html) (n. /rɪˈseʃn/): 经济衰退；萧条 — Small cafés struggled during the brief recession.
+- [**tariff**](https://star.mateby.com/words/tariff.html) (n. /ˈtærɪf/): 关税；价目表 — Higher tariffs raised prices on imported steel.
+- [**allocate**](https://star.mateby.com/words/allocate.html) (v. /ˈæləkeɪt/): 分配；拨给 — Councils must allocate funds fairly across schools.
+- [**legislation**](https://star.mateby.com/words/legislation.html) (n. /ˌledʒɪsˈleɪʃn/): 法规；立法 — New legislation bans single-use plastics in shops.
+- [**enforce**](https://star.mateby.com/words/enforce.html) (v. /ɪnˈfɔːs/): 强制执行；实施 — Rangers enforce strict fishing bans inside reefs.
+- [**accountable**](https://star.mateby.com/words/accountable.html) (adj. /əˈkaʊntəbl/): 负有责任的；应受问责的 — Officials must stay accountable to local residents.
+- [**transparent**](https://star.mateby.com/words/transparent.html) (adj. /trænsˈpærənt/): 透明的；公开明了的 — A transparent budget builds long-term public trust.
+- [**regulation**](https://star.mateby.com/words/regulation.html) (n. /ˌreɡjuˈleɪʃn/): 规章；监管规则 — Safety regulation lowered construction accidents.
+- [**deter**](https://star.mateby.com/words/deter.html) (v. /dɪˈtɜː(r)/): 威慑；阻止 — Visible patrols help deter nighttime theft.
+- [**mandatory**](https://star.mateby.com/words/mandatory.html) (adj. /ˈmændətəri/): 强制性的；必须的 — Helmets are mandatory on urban bike highways.
+- [**exempt**](https://star.mateby.com/words/exempt.html) (v. /ɪɡˈzempt/): 豁免；免除 — Small charities are exempt from property taxes.
+- [**implement**](https://star.mateby.com/words/implement.html) (v. /ˈɪmplɪment/): 实施；落实 — Schools began to implement outdoor play hours.
+- [**reform**](https://star.mateby.com/words/reform.html) (n. /rɪˈfɔːm/): 改革；革新 — Transit reform cut daily commute times.
+- [**heritage**](https://star.mateby.com/words/heritage.html) (n. /ˈherɪtɪdʒ/): 遗产；传统传承 — Craft festivals celebrate local cultural heritage.
+- [**diversity**](https://star.mateby.com/words/diversity.html) (n. /daɪˈvɜːsəti/): 多样性 — Workplace diversity sparks creative problem solving.
+- [**migrate**](https://star.mateby.com/words/migrate.html) (v. /maɪˈɡreɪt/): 迁徙；移居 — Millions of songbirds migrate south before winter.
+- [**integrate**](https://star.mateby.com/words/integrate.html) (v. /ˈɪntɪɡreɪt/): 融入；整合 — Language classes help newcomers integrate smoothly.
+- [**prestigious**](https://star.mateby.com/words/prestigious.html) (adj. /preˈstɪdʒəs/): 享有盛誉的；德高望重的 — She earned a scholarship to a prestigious academy.
+- [**altruism**](https://star.mateby.com/words/altruism.html) (n. /ˈæltruɪzəm/): 利他主义；无私关怀 — Quiet acts of altruism hold neighborhoods together.
+- [**conformity**](https://star.mateby.com/words/conformity.html) (n. /kənˈfɔːməti/): 从众；遵循一致 — Strong conformity can discourage bold ideas.
+- [**stereotype**](https://star.mateby.com/words/stereotype.html) (n. /ˈsteriətaɪp/): 刻板印象 — Travel breaks down cultural stereotypes.
+- [**alienation**](https://star.mateby.com/words/alienation.html) (n. /ˌeɪliəˈneɪʃn/): 疏离感；隔阂 — Long commutes can deepen urban alienation.
+- [**nostalgia**](https://star.mateby.com/words/nostalgia.html) (n. /nɒˈstældʒə/): 怀旧；乡愁 — Old vinyl songs spark gentle nostalgia.
+- [**infrastructure**](https://star.mateby.com/words/infrastructure.html) (n. /ˈɪnfrəstrʌktʃə(r)/): 基础设施 — Modern infrastructure lowers freight costs.
+- [**congestion**](https://star.mateby.com/words/congestion.html) (n. /kənˈdʒestʃən/): 拥堵；阻塞 — Peak-hour congestion wastes fuel and time.
+- [**sprawl**](https://star.mateby.com/words/sprawl.html) (n. /sprɔːl/): 无序蔓延 — Suburban sprawl increases car dependency.
+- [**metropolis**](https://star.mateby.com/words/metropolis.html) (n. /məˈtrɒpəlɪs/): 大都市 — Tokyo functions as a remarkably punctual metropolis.
+- [**commute**](https://star.mateby.com/words/commute.html) (v. /kəˈmjuːt/): 通勤 — Many residents commute by ferry across the bay.
+- [**revitalize**](https://star.mateby.com/words/revitalize.html) (v. /ˌriːˈvaɪtəlaɪz/): 振兴；重焕生机 — Art markets helped revitalize the old dock.
+- [**skyline**](https://star.mateby.com/words/skyline.html) (n. /ˈskaɪlaɪn/): 天际线 — New towers reshaped the coastal skyline.
+- [**residential**](https://star.mateby.com/words/residential.html) (adj. /ˌrezɪˈdenʃl/): 住宅区的 — Quiet residential lanes sit just behind the market.
+- [**amenity**](https://star.mateby.com/words/amenity.html) (n. /əˈmiːnəti/): 便民设施；生活配套 — Parks and libraries are vital civic amenities.
+- [**density**](https://star.mateby.com/words/density.html) (n. /ˈdensəti/): 密度 — Higher density supports walkable transit.
+- [**cognitive**](https://star.mateby.com/words/cognitive.html) (adj. /ˈkɒɡnətɪv/): 认知的 — Sleep strengthens cognitive flexibility and recall.
+- [**sedentary**](https://star.mateby.com/words/sedentary.html) (adj. /ˈsedntri/): 久坐的 — Sedentary office habits raise health risks.
+- [**chronic**](https://star.mateby.com/words/chronic.html) (adj. /ˈkrɒnɪk/): 慢性的；长期的 — Chronic stress disrupts healthy sleep patterns.
+- [**fatigue**](https://star.mateby.com/words/fatigue.html) (n. /fəˈtiːɡ/): 疲劳；乏力 — Driver fatigue remains a leading road hazard.
+- [**alleviate**](https://star.mateby.com/words/alleviate.html) (v. /əˈliːvieɪt/): 缓和；减轻 — Evening walks help alleviate mental tension.
+- [**rehabilitate**](https://star.mateby.com/words/rehabilitate.html) (v. /ˌriːəˈbɪlɪteɪt/): 康复；恢复原状 — Clinics help patients rehabilitate after surgery.
+- [**epidemic**](https://star.mateby.com/words/epidemic.html) (n. /ˌepɪˈdemɪk/): 流行病；蔓延现象 — Health teams contained the seasonal epidemic.
+- [**mindfulness**](https://star.mateby.com/words/mindfulness.html) (n. /ˈmaɪndfʊlnəs/): 正念；专注当下 — Short mindfulness breaks improve study focus.
+- [**vulnerability**](https://star.mateby.com/words/vulnerability.html) (n. /ˌvʌlnərəˈbɪləti/): 脆弱性；易受伤害 — Coastal homes face growing storm vulnerability.
+- [**longevity**](https://star.mateby.com/words/longevity.html) (n. /lɒnˈdʒevəti/): 长寿；长久存在 — Balanced diets contribute to healthy longevity.
+- [**compelling**](https://star.mateby.com/words/compelling.html) (adj. /kəmˈpelɪŋ/): 令人信服的；极具吸引力的 — The report presents compelling climate evidence.
+- [**refute**](https://star.mateby.com/words/refute.html) (v. /rɪˈfjuːt/): 反驳；驳斥 — New fossils refute the older migration claim.
+- [**corroborate**](https://star.mateby.com/words/corroborate.html) (v. /kəˈrɒbəreɪt/): 证实；印证 — Independent tests corroborate the lab findings.
+- [**undermine**](https://star.mateby.com/words/undermine.html) (v. /ˌʌndəˈmaɪn/): 逐渐削弱；暗中破坏 — Rumors quickly undermine team confidence.
+- [**elaborate**](https://star.mateby.com/words/elaborate.html) (v. /ɪˈlæbəreɪt/): 详细阐述 — Please elaborate on how the survey worked.
+- [**coherent**](https://star.mateby.com/words/coherent.html) (adj. /kəʊˈhɪərənt/): 连贯的；条理清晰的 — High-scoring essays build a coherent narrative.
+- [**arbitrary**](https://star.mateby.com/words/arbitrary.html) (adj. /ˈɑːbɪtrəri/): 武断的；随意的 — Arbitrary deadlines frustrate engineering teams.
+- [**substantiate**](https://star.mateby.com/words/substantiate.html) (v. /səbˈstænʃieɪt/): 用事实证实 — Writers must substantiate claims with data.
+- [**implication**](https://star.mateby.com/words/implication.html) (n. /ˌɪmplɪˈkeɪʃn/): 潜在影响；含义 — Policy shifts carry wide economic implications.
+- [**pragmatism**](https://star.mateby.com/words/pragmatism.html) (n. /ˈpræɡmətɪzəm/): 实用主义 — Her pragmatism turned theory into results.
